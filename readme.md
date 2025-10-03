@@ -50,7 +50,7 @@ mkdir -p ros2_ws_ex03/src
 cd ~/ros2_ws_ex03/src
 git clone <this-repo-url>
 cd ~/ros2_ws_ex03
-colcon build --packages-select mr_holo_omni_4w --symlink-install 
+colcon build --packages-select mr_holo_omni_4w_ex03 --symlink-install 
 source install/setup.bash
 ```
 
@@ -61,13 +61,13 @@ source install/setup.bash
 To run the odometry node:
 
 ```bash
-ros2 run mr_holo_omni_4w mr_odom_node_p2
+ros2 run mr_holo_omni_4w_ex03 mr_odom_node_p2
 ```
 
 To run the Mobile Robot Model:
 
 ```bash
-ros2 launch mr_holo_omni_4w robot_spawn.launch.py
+ros2 launch mr_holo_omni_4w_ex03 robot_spawn.launch.py
 ```
 
 To run Rviz2:
